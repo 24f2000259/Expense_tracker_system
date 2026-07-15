@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    background: #f5f7fb;
+    font-family: Arial, sans-serif;
+}
+.main-layout {
+    display: flex;
+}
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #111827;
+    color: white;
+    padding: 20px;
+    position: fixed;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar .logo {
+    margin-bottom: 30px;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #1f2937;
+    transform: translateX(5px);
+}
+.active-menu {
+    background: #2563eb;
+}
+
+.logout-btn {
+    margin-top: auto;
+    width: 100%;
+}
+.content-area {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 30px;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+.page-container {
+    max-width: 900px;
+    margin: auto;
+}
+.chart-container {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.chart-container canvas {
+    max-height: 350px !important;
+}
+.card {
+    border-radius: 20px;
+    padding: 25px;
+}
+.income-card,
+.expense-card,
+.balance-card,
+.budget-card {
+    min-height: 200px;
+    color: white;
+    transition: 0.3s;
+}
+.savings-card {
+    color: white;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+.income-card:hover,
+.expense-card:hover,
+.balance-card:hover,
+.budget-card:hover,
+.savings-card:hover {
+    transform: translateY(-5px);
+}
+.income-card {
+    background: linear-gradient(135deg, #16a34a, #4ade80);
+}
+.expense-card {
+    background: linear-gradient(135deg, #dc2626, #fb7185);
+}
+.balance-card {
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+}
+.budget-card {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+.savings-card {
+    background: linear-gradient(135deg, #7c3aed, #a78bfa);
+}
+.card h1 {
+    font-size: 3rem;
+    margin-top: 15px;
+}
+input {
+    width: 100%;
+}
+.list-group-item button {
+    width: auto !important;
+}
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+    .content-area {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+        padding: 20px;
+    }
+    .card h1 {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 576px) {
+    .main-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+    }
+    .content-area {
+        margin-left: 0;
+        width: 100%;
+    }
+}
